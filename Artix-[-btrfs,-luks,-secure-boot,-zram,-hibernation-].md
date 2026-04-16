@@ -58,19 +58,6 @@ fstabgen -U /mnt >> /mnt/etc/fstab
 ```bash
 artix-chroot /mnt
 ```
-
-### Swapfile Creation (Btrfs)
-```bash
-touch /swap/swapfile
-chattr +C /swap/swapfile
-btrfs property set /swap/swapfile compression none
-fallocate -l 8G /swap/swapfile
-chmod 600 /swap/swapfile
-mkswap /swap/swapfile
-swapon /swap/swapfile
-
-# Add to fstab
-echo "/swap/swapfile none swap defaults 0 0" >> /etc/fstab
 ```
 
 ### Network

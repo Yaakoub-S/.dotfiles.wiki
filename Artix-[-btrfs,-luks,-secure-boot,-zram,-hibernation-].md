@@ -1,5 +1,5 @@
 ### Before starting
-* It's assumed that the machine is connected through ethernet. If not refer to a guide to connect through wifi.
+* It's assumed that the machine has a working internet connection.
 
 ### 1. Pre-Installation
 **Set Keymap & Sync Time**
